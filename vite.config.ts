@@ -15,8 +15,10 @@ export default defineConfig({
         short_name: 'Fantasy',
         description: 'Informe diario y estadísticas de mi equipo de LaLiga Fantasy',
         lang: 'es',
-        start_url: './',
-        scope: './',
+        // Explicit paths so this app only claims /Fantasy-league/ and other apps on pedromasb.github.io can install.
+        id: '/Fantasy-league/',
+        start_url: '/Fantasy-league/',
+        scope: '/Fantasy-league/',
         display: 'standalone',
         orientation: 'portrait',
         background_color: '#f6f3ee',
