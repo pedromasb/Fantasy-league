@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-17T08:13:08.315Z",
+  "updated": "2026-12-04T12:48:03.470Z",
   "players": {
     "luis-castro": {
       "id": "luis-castro",
@@ -2254,6 +2254,51 @@
       "fullName": "Andoni Gorosabel",
       "ffId": 3799,
       "statsUpdated": "2026-11-17"
+    },
+    "pedro-diaz": {
+      "id": "pedro-diaz",
+      "name": "Pedro Díaz",
+      "pos": "MID",
+      "team": "Rayo Vallecano",
+      "fullName": "Pedro Díaz",
+      "ffId": 3623,
+      "statsUpdated": "2026-12-04"
+    },
+    "aitor-ruibal": {
+      "id": "aitor-ruibal",
+      "name": "Aitor Ruibal",
+      "pos": "DEF",
+      "team": "Betis",
+      "fullName": "Aitor Ruibal",
+      "ffId": 5051,
+      "statsUpdated": "2026-12-04"
+    },
+    "moi-gomez": {
+      "id": "moi-gomez",
+      "name": "Moi Gómez",
+      "pos": "MID",
+      "team": "Osasuna",
+      "fullName": "Moi Gómez",
+      "ffId": 841,
+      "statsUpdated": "2026-12-04"
+    },
+    "fortuno": {
+      "id": "fortuno",
+      "name": "A. Fortuño",
+      "pos": "GK",
+      "team": "Espanyol",
+      "fullName": "Fortuño",
+      "ffId": 10219,
+      "statsUpdated": "2026-12-04"
+    },
+    "gabriel-jesus": {
+      "id": "gabriel-jesus",
+      "name": "Gabriel Jesus",
+      "pos": "STR",
+      "team": "Barcelona",
+      "fullName": "Gabriel Jesus",
+      "ffId": 3724,
+      "statsUpdated": "2026-12-04"
     }
   },
   "markets": {
@@ -7345,13 +7390,305 @@
           ]
         }
       ]
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "formation": "5-2-3",
+      "teamValue": 226056567,
+      "signings": "19/26",
+      "slots": [
+        {
+          "playerId": "fortuno",
+          "starter": true,
+          "value": 6756076,
+          "points": 76,
+          "average": 10.86,
+          "recent": [
+            13,
+            11,
+            14,
+            13,
+            null
+          ],
+          "clause": 18426493,
+          "clauseLockDays": 12
+        },
+        {
+          "playerId": "bartra",
+          "starter": true,
+          "value": 47582327,
+          "points": 78,
+          "status": "available",
+          "average": 5.57,
+          "recent": [
+            14,
+            17,
+            6,
+            5,
+            null
+          ],
+          "clause": 59000011
+        },
+        {
+          "playerId": "revivo",
+          "starter": true,
+          "value": 14247334,
+          "points": 69,
+          "average": 6.27,
+          "recent": [
+            4,
+            10,
+            15,
+            -2,
+            null
+          ],
+          "clause": 36841947
+        },
+        {
+          "playerId": "m-loureiro",
+          "starter": true,
+          "value": 1703284,
+          "points": 42,
+          "average": 4.2,
+          "recent": [
+            7,
+            9,
+            3,
+            0,
+            null
+          ],
+          "clause": 17421961
+        },
+        {
+          "playerId": "kike-salas",
+          "starter": true,
+          "value": 49077937,
+          "points": 71,
+          "average": 5.92,
+          "recent": [
+            13,
+            8,
+            13,
+            -2,
+            null
+          ],
+          "clause": 35720994,
+          "clauseLockDays": 2
+        },
+        {
+          "playerId": "v-rosier",
+          "starter": true,
+          "value": 1862432,
+          "points": 34,
+          "average": 4.86,
+          "recent": [
+            1,
+            7,
+            15,
+            7,
+            null
+          ],
+          "clause": 1222348,
+          "clauseLockDays": 2
+        },
+        {
+          "playerId": "militao",
+          "starter": false,
+          "value": 4619490,
+          "points": 4,
+          "status": "available",
+          "average": 2,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            2
+          ],
+          "clause": 15151133
+        },
+        {
+          "playerId": "ferland-mendy",
+          "starter": false,
+          "value": 699526,
+          "points": 0,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "playerId": "johaneko",
+          "starter": false,
+          "value": 752292,
+          "points": 23,
+          "average": 1.77,
+          "recent": [
+            1,
+            1,
+            null,
+            2,
+            null
+          ],
+          "status": "available"
+        },
+        {
+          "playerId": "marc-roca",
+          "starter": true,
+          "value": 46225988,
+          "points": 69,
+          "average": 4.93,
+          "recent": [
+            7,
+            7,
+            6,
+            4,
+            null
+          ],
+          "clause": 54609635
+        },
+        {
+          "playerId": "moi-gomez",
+          "starter": true,
+          "value": 9271048,
+          "points": 67,
+          "average": 6.09,
+          "recent": [
+            7,
+            6,
+            10,
+            3,
+            null
+          ],
+          "clause": 10770214,
+          "clauseLockDays": 9
+        },
+        {
+          "playerId": "pedro-diaz",
+          "starter": false,
+          "value": 760224,
+          "points": 39,
+          "average": 2.79,
+          "recent": [
+            7,
+            4,
+            3,
+            2,
+            null
+          ]
+        },
+        {
+          "playerId": "aitor-ruibal",
+          "starter": false,
+          "value": 718654,
+          "points": 11,
+          "average": 2.2,
+          "recent": [
+            0,
+            3,
+            6,
+            2,
+            null
+          ],
+          "clauseLockDays": 4
+        },
+        {
+          "playerId": "felix-correia",
+          "starter": true,
+          "value": 20291832,
+          "points": 73,
+          "average": 6.64,
+          "recent": [
+            11,
+            10,
+            5,
+            10,
+            null
+          ],
+          "clause": 36282804,
+          "captain": true
+        },
+        {
+          "playerId": "cepeda",
+          "starter": true,
+          "value": 3615126,
+          "points": 59,
+          "status": "available",
+          "average": 4.21,
+          "recent": [
+            4,
+            4,
+            5,
+            2,
+            null
+          ],
+          "clause": 3644732,
+          "clauseLockDays": 13
+        },
+        {
+          "playerId": "gabriel-jesus",
+          "starter": true,
+          "value": 15736300,
+          "points": 42,
+          "average": 3.5,
+          "recent": [
+            8,
+            null,
+            null,
+            null,
+            1
+          ],
+          "clause": 16018069,
+          "clauseLockDays": 13
+        },
+        {
+          "playerId": "nico-serrano",
+          "starter": false,
+          "value": 701198,
+          "points": 2,
+          "status": "available",
+          "average": 0.22,
+          "recent": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "clause": 1000000
+        },
+        {
+          "playerId": "sanchez-flores",
+          "starter": false,
+          "value": 580867,
+          "points": 19,
+          "status": "available",
+          "average": 2.11,
+          "recent": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "clause": 1000000
+        },
+        {
+          "playerId": "matarazzo",
+          "starter": true,
+          "value": 761145
+        }
+      ]
     }
   },
   "purchases": {
     "ferran-jutgla": 15471646,
     "bernardo-silva": 36000000,
     "saliba": 12500000,
-    "cepeda": 2750001,
+    "cepeda": 3644732,
     "raba": 797111,
     "ferland-mendy": 750001,
     "de-haas": 4340288,
@@ -7361,7 +7698,14 @@
     "fofana": 40000011,
     "bil-nsongo": 13074405,
     "marc-roca": 37302121,
-    "m-loureiro": 1400000
+    "m-loureiro": 1400000,
+    "pedro-diaz": 3000000,
+    "kike-salas": 35720994,
+    "v-rosier": 1222348,
+    "aitor-ruibal": 1500001,
+    "moi-gomez": 10770214,
+    "fortuno": 18426493,
+    "gabriel-jesus": 16018069
   },
   "reports": {
     "2026-10-19": {
@@ -13296,10 +13640,501 @@
         ],
         "note": "Capitán: Unai Simón. Revisa a Cepeda el lunes."
       }
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "title": "Capitán Fortuño, blindar a Kike Salas y reforzar el medio con 50 M€",
+      "summary": "Mucho movimiento: Fortuño (10,86 de media, el mejor portero de la liga ahora mismo) por Unai Simón, Kike Salas, Moi Gómez y Rosier en defensa y medio, y te pagaron la cláusula de Fofana (52 M€, 9,8 M€ más de lo que vale hoy). Tienes 50,37 M€ disponibles. Hoy: pon de capitán a Fortuño antes de las 21:00, guarda ~14 M€ para la cláusula de Kike Salas (se desbloquea el ~6 dic y ya vale 13 M€ más que su cláusula) y usa el resto para un medio fuerte: solo tienes dos centrocampistas.",
+      "analyses": [
+        {
+          "icon": "©️",
+          "title": "Capitán de la jornada 15: Fortuño, no Correia",
+          "question": "¿A quién dar la capitanía?",
+          "table": {
+            "head": [
+              "Jugador",
+              "Media",
+              "Últimas 5",
+              "Prob. J15",
+              "Rival J15",
+              "Cuándo"
+            ],
+            "rows": [
+              [
+                "A. Fortuño (POR)",
+                "10,86",
+                "13, 11, 14, 13",
+                "90%",
+                "Alavés ✈️",
+                "Hoy 21:00"
+              ],
+              [
+                "Félix Correia (DEL) · tu capitán",
+                "6,64",
+                "11, 10, 5, 10",
+                "90%",
+                "Málaga 🏠",
+                "Lun 21:00"
+              ],
+              [
+                "Revivo (DEF)",
+                "6,27",
+                "4, 10, 15, -2",
+                "90%",
+                "Osasuna ✈️",
+                "Dom 14:00"
+              ],
+              [
+                "Moi Gómez (MED)",
+                "6,09",
+                "7, 6, 10, 3",
+                "90%",
+                "Elche 🏠",
+                "Dom 14:00"
+              ],
+              [
+                "Kike Salas (DEF)",
+                "5,92",
+                "13, 8, 13, -2",
+                "95%",
+                "Málaga 🏠",
+                "Lun 21:00"
+              ]
+            ],
+            "pick": 0
+          },
+          "points": [
+            "Fortuño tiene la mejor media del equipo con diferencia (10,86) y lleva cuatro jornadas seguidas por encima de 10 puntos.",
+            "Correia es buena opción (6,64), pero Fortuño le saca más de 4 puntos de media: como capitán vale el doble.",
+            "El Alavés-Espanyol es hoy a las 21:00: cambia el capitán antes de esa hora."
+          ],
+          "conclusion": "Capitán: Fortuño. Cámbialo antes de las 21:00 de hoy.",
+          "playerIds": [
+            "fortuno",
+            "felix-correia",
+            "revivo",
+            "moi-gomez",
+            "kike-salas"
+          ]
+        },
+        {
+          "icon": "🔐",
+          "title": "Cláusulas: Kike Salas y Rosier se desbloquean el domingo",
+          "question": "¿Qué cláusulas quedan expuestas?",
+          "table": {
+            "head": [
+              "Jugador",
+              "Valor hoy",
+              "Cláusula",
+              "Margen",
+              "Estado",
+              "Coste para ~+25%"
+            ],
+            "rows": [
+              [
+                "Kike Salas",
+                "49,08 M€ (+15% en la semana)",
+                "35,72 M€",
+                "-27%",
+                "Se desbloquea ~6 dic",
+                "→ 61 M€: ~12,7 M€"
+              ],
+              [
+                "V. Rosier",
+                "1,86 M€ (+27% en la semana)",
+                "1,22 M€",
+                "-34%",
+                "Se desbloquea ~6 dic",
+                "→ 2,5 M€: ~0,65 M€"
+              ],
+              [
+                "Marc Roca",
+                "46,23 M€",
+                "54,61 M€",
+                "+18%",
+                "Bien",
+                "—"
+              ],
+              [
+                "Bartra",
+                "47,58 M€ (+8,5% en la semana)",
+                "59,00 M€",
+                "+24%",
+                "Vigilar",
+                "—"
+              ],
+              [
+                "Moi Gómez",
+                "9,27 M€ (+16% en la semana)",
+                "10,77 M€",
+                "+16%",
+                "Bloqueada hasta ~13 dic",
+                "—"
+              ],
+              [
+                "Félix Correia",
+                "20,29 M€ (+19% en la semana)",
+                "36,28 M€",
+                "+79%",
+                "Bien",
+                "—"
+              ],
+              [
+                "Revivo",
+                "14,25 M€",
+                "36,84 M€",
+                "+159%",
+                "Bien",
+                "—"
+              ],
+              [
+                "Fortuño",
+                "6,76 M€",
+                "18,43 M€",
+                "+173%",
+                "Bloqueada",
+                "—"
+              ],
+              [
+                "Cepeda",
+                "3,62 M€",
+                "3,64 M€",
+                "0%",
+                "Bloqueada hasta ~17 dic",
+                "luego subir"
+              ]
+            ]
+          },
+          "points": [
+            "Kike Salas es el riesgo grande: pagaste 35,72 M€ y ya vale 49,08 M€. En cuanto se desbloquee (~domingo), cualquiera se lo lleva por 13 M€ menos de lo que vale.",
+            "Rosier igual, en pequeño: vale 1,86 M€ con cláusula de 1,22 M€.",
+            "Bartra y Roca tienen margen, pero suben: revísalos cada pocos días."
+          ],
+          "conclusion": "Guarda ~13,5 M€ para el domingo: Kike Salas a ~61 M€ y Rosier a ~2,5 M€ en cuanto se desbloqueen.",
+          "playerIds": [
+            "kike-salas",
+            "v-rosier",
+            "bartra",
+            "marc-roca",
+            "moi-gomez"
+          ]
+        },
+        {
+          "icon": "📈",
+          "title": "Balance de las últimas dos semanas",
+          "question": "¿Cómo han salido las operaciones?",
+          "table": {
+            "head": [
+              "Operación",
+              "Importe",
+              "Valor hoy",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "Fofana: te pagaron la cláusula",
+                "+52,00 M€",
+                "42,22 M€",
+                "+9,8 M€ sobre su valor (lo compraste por 40 M€)"
+              ],
+              [
+                "Unai Simón vendido / Fortuño fichado",
+                "+34,48 / -18,43 M€",
+                "34,53 / 6,76 M€",
+                "Fortuño puntúa más (10,86 frente a 7,14) y te sobran 16 M€"
+              ],
+              [
+                "Kike Salas",
+                "-35,72 M€",
+                "49,08 M€",
+                "+13,4 M€ (+37%)"
+              ],
+              [
+                "Moi Gómez",
+                "-10,77 M€",
+                "9,27 M€",
+                "-1,5 M€, pero sube un 16% a la semana"
+              ],
+              [
+                "Rosier",
+                "-1,22 M€",
+                "1,86 M€",
+                "+52%"
+              ],
+              [
+                "Bil Nsongo vendido",
+                "+14,41 M€",
+                "—",
+                "+1,33 M€ sobre lo que pagaste"
+              ],
+              [
+                "Gabriel Jesus",
+                "-16,02 M€",
+                "15,74 M€",
+                "Su valor cae (-13% en la semana) y es suplente en el Barça (40%)"
+              ]
+            ]
+          },
+          "points": [
+            "Fortuño es un gran acierto para puntos, aunque pagaste mucho más que su valor (18,43 M€ por 6,76 M€): ese dinero solo se recupera si alguien paga su cláusula.",
+            "Gabriel Jesus es la compra más dudosa: 3,5 de media, 40% de titularidad y su valor cae un 42% en el mes.",
+            "Jornadas 13 y 14: 65 y 43 puntos."
+          ],
+          "conclusion": "Muy buen ciclo, sobre todo Fofana y Kike Salas. Vigila a Gabriel Jesus: si no juega este fin de semana, véndelo antes de que pierda más.",
+          "playerIds": [
+            "fofana",
+            "fortuno",
+            "kike-salas",
+            "gabriel-jesus"
+          ]
+        },
+        {
+          "icon": "📋",
+          "title": "Tu 5-2-3 de la jornada 15",
+          "question": "¿Está bien el once?",
+          "table": {
+            "head": [
+              "Jugador",
+              "Media",
+              "Prob. J15",
+              "Rival J15"
+            ],
+            "rows": [
+              [
+                "Fortuño",
+                "10,86",
+                "90%",
+                "Alavés ✈️"
+              ],
+              [
+                "Kike Salas",
+                "5,92",
+                "95%",
+                "Málaga 🏠"
+              ],
+              [
+                "Revivo",
+                "6,27",
+                "90%",
+                "Osasuna ✈️"
+              ],
+              [
+                "Bartra",
+                "5,57",
+                "70%",
+                "Atlético ✈️"
+              ],
+              [
+                "V. Rosier",
+                "4,86",
+                "80%",
+                "Elche 🏠"
+              ],
+              [
+                "M. Loureiro",
+                "4,20",
+                "70%",
+                "Racing ✈️ (la peor defensa)"
+              ],
+              [
+                "Moi Gómez",
+                "6,09",
+                "90%",
+                "Elche 🏠"
+              ],
+              [
+                "Marc Roca",
+                "4,93",
+                "80%",
+                "Atlético ✈️"
+              ],
+              [
+                "Félix Correia",
+                "6,64",
+                "90%",
+                "Málaga 🏠"
+              ],
+              [
+                "Cepeda",
+                "4,21",
+                "70%",
+                "Osasuna ✈️"
+              ],
+              [
+                "Gabriel Jesus",
+                "3,50",
+                "sin dato (40% titularidad)",
+                "Celta 🏠"
+              ]
+            ]
+          },
+          "points": [
+            "La defensa de cinco es muy buena: todos por encima de 4 de media.",
+            "El punto débil es Gabriel Jesus: si el sábado no sale en el once probable del Barça, no tienes un recambio claro (Pedro Díaz y Ruibal juegan poco).",
+            "Con solo dos medios, un centrocampista titular de nivel te daría más puntos que el quinto defensa o Gabriel Jesus."
+          ],
+          "conclusion": "El once vale. Capitán Fortuño. Revisa a Gabriel Jesus el sábado. Pásame el mercado de hoy para buscar un medio con la caja que te sobra (~36 M€).",
+          "playerIds": [
+            "gabriel-jesus",
+            "moi-gomez",
+            "marc-roca"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Plan para hoy",
+          "icon": "🚨",
+          "items": [
+            {
+              "text": "1. Antes de las 21:00: capitán Fortuño (no Correia).",
+              "playerId": "fortuno"
+            },
+            {
+              "text": "2. Guarda ~13,5 M€ para las cláusulas de Kike Salas y Rosier (se desbloquean el ~6 dic).",
+              "playerId": "kike-salas"
+            },
+            {
+              "text": "3. Con el resto (~36 M€), ficha un centrocampista titular: pásame el mercado."
+            },
+            {
+              "text": "4. Vende a Nico Serrano, Johaneko y Sánchez Flores si aún los tienes: no juegan.",
+              "playerId": "nico-serrano"
+            }
+          ]
+        },
+        {
+          "title": "Para mañana",
+          "icon": "📸",
+          "items": [
+            {
+              "text": "Pásame el mercado de hoy y dime por quién es la puja pendiente de 697.171 €."
+            },
+            {
+              "text": "¿Cuándo y por cuánto vendiste a Bernardo? No sale en el histórico que me pasaste."
+            }
+          ]
+        }
+      ],
+      "players": {
+        "fortuno": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "Capitán: 10,86 de media, cuatro jornadas seguidas por encima de 10. Hoy en Vitoria (90%)."
+        },
+        "kike-salas": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "5,92 de media y 95% ante el Málaga. Ya vale 49 M€ y su cláusula es 35,7 M€: súbela a ~61 M€ en cuanto se desbloquee (~6 dic)."
+        },
+        "revivo": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "6,27 de media y 90% en Pamplona. Cláusula de sobra (36,8 M€)."
+        },
+        "bartra": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "5,57 de media y su valor sigue subiendo (47,6 M€). Cláusula con un 24% de margen: vigílala."
+        },
+        "v-rosier": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "4,86 de media y +27% de valor en la semana. Sube su cláusula (~1,22 M€) cuando se desbloquee (~6 dic)."
+        },
+        "m-loureiro": {
+          "verdict": "alinear",
+          "confidence": "media",
+          "text": "Visita al Racing, la peor defensa: buen partido. Cláusula a 17,4 M€."
+        },
+        "moi-gomez": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "6,09 de media y +16% de valor en la semana. Recibe al Elche."
+        },
+        "marc-roca": {
+          "verdict": "alinear",
+          "confidence": "media",
+          "text": "Titular (80%) en el Metropolitano. Cláusula a 54,6 M€."
+        },
+        "felix-correia": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "6,64 de media y su valor no para (20,3 M€, +179% en el mes). Buen jugador, pero el capitán debe ser Fortuño."
+        },
+        "cepeda": {
+          "verdict": "alinear",
+          "confidence": "media",
+          "text": "Lo recompraste: 70% de jugar en Pamplona, 4,21 de media."
+        },
+        "gabriel-jesus": {
+          "verdict": "vigilar",
+          "confidence": "baja",
+          "text": "Suplente en el Barça (40% de titularidad), 3,5 de media y su valor cae (-13% en la semana). Si no juega este fin de semana, véndelo."
+        },
+        "pedro-diaz": {
+          "verdict": "banquillo",
+          "confidence": "media",
+          "text": "Juega poco (40%) y 2,79 de media."
+        },
+        "aitor-ruibal": {
+          "verdict": "banquillo",
+          "confidence": "media",
+          "text": "Recambio barato; 40% de titularidad."
+        },
+        "militao": {
+          "verdict": "mantener",
+          "confidence": "media",
+          "text": "Decisión tuya: se queda. Su valor sigue bajando (-29% en el mes) aunque ya tiene un 50% de jugar."
+        },
+        "ferland-mendy": {
+          "verdict": "mantener",
+          "confidence": "media",
+          "text": "Apuesta especulativa; sube despacio."
+        },
+        "johaneko": {
+          "verdict": "vender",
+          "confidence": "alta",
+          "text": "10% de jugar. Véndelo directamente a LALIGA."
+        },
+        "nico-serrano": {
+          "verdict": "vender",
+          "confidence": "alta",
+          "text": "0% de jugar. Véndelo directamente a LALIGA."
+        },
+        "sanchez-flores": {
+          "verdict": "vender",
+          "confidence": "media",
+          "text": "Sobra con Matarazzo."
+        },
+        "matarazzo": {
+          "verdict": "alinear",
+          "confidence": "media",
+          "text": "Entrenador (Villarreal - Real Sociedad)."
+        }
+      },
+      "lineup": {
+        "formation": "5-2-3",
+        "ids": [
+          "fortuno",
+          "bartra",
+          "revivo",
+          "m-loureiro",
+          "kike-salas",
+          "v-rosier",
+          "marc-roca",
+          "moi-gomez",
+          "felix-correia",
+          "cepeda",
+          "gabriel-jesus",
+          "matarazzo"
+        ],
+        "note": "Capitán: Fortuño (cámbialo antes de las 21:00). Revisa a Gabriel Jesus el sábado."
+      }
     }
   },
   "bids": [],
-  "budgetDate": "2026-11-17",
+  "budgetDate": "2026-12-04",
   "ledger": [
     {
       "date": "2026-09-23",
@@ -13767,6 +14602,235 @@
       "playerName": "Félix Correia",
       "from": 8000001,
       "to": 30282804
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "clausula",
+      "playerId": "m-loureiro",
+      "ffId": 10478,
+      "playerName": "M. Loureiro",
+      "from": 1400001,
+      "to": 17421961
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "clausula",
+      "playerId": "fofana",
+      "ffId": 9670,
+      "playerName": "Fofana",
+      "from": 40000011,
+      "to": 52000011
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "clausula",
+      "playerId": "cepeda",
+      "ffId": 17248,
+      "playerName": "Cepeda",
+      "from": 14951156,
+      "to": 20951156
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "clausula",
+      "playerId": "felix-correia",
+      "ffId": 8091,
+      "playerName": "Félix Correia",
+      "from": 30282804,
+      "to": 36282804
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "compra",
+      "playerId": "pedro-diaz",
+      "ffId": 3623,
+      "playerName": "Pedro Díaz",
+      "amount": 3000000,
+      "counterpart": "Paibol Nedved"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "clausula",
+      "playerId": "revivo",
+      "ffId": 14377,
+      "playerName": "Revivo",
+      "from": 23841947,
+      "to": 29841947
+    },
+    {
+      "date": "2026-11-20",
+      "kind": "venta",
+      "playerId": "bernardo-silva",
+      "ffId": 3431,
+      "playerName": "Bernardo Silva",
+      "counterpart": "por confirmar"
+    },
+    {
+      "date": "2026-11-21",
+      "kind": "expirado",
+      "playerId": "pedro-diaz",
+      "ffId": 3623,
+      "playerName": "Pedro Díaz"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "venta",
+      "playerId": "bil-nsongo",
+      "ffId": 16863,
+      "playerName": "Bil Nsongo",
+      "amount": 14406558,
+      "counterpart": "LALIGA"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "venta",
+      "playerId": "ibanez",
+      "ffId": 10258,
+      "playerName": "Ibáñez",
+      "amount": 17156102,
+      "counterpart": "LALIGA"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "compra",
+      "playerId": "kike-salas",
+      "ffId": 9931,
+      "playerName": "Kike Salas",
+      "amount": 35720994,
+      "counterpart": "Yorch Fergusson"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "venta",
+      "playerId": "raba",
+      "ffId": 3732,
+      "playerName": "Raba",
+      "amount": 1000000,
+      "counterpart": "Paibol Nedved"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "compra",
+      "playerId": "v-rosier",
+      "ffId": 9531,
+      "playerName": "V. Rosier",
+      "amount": 1222348,
+      "counterpart": "Yorch Fergusson"
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "clausula",
+      "playerId": "revivo",
+      "ffId": 14377,
+      "playerName": "Revivo",
+      "from": 29841947,
+      "to": 36841947
+    },
+    {
+      "date": "2026-11-24",
+      "kind": "clausula",
+      "playerId": "bartra",
+      "ffId": 322,
+      "playerName": "Bartra",
+      "from": 52000011,
+      "to": 59000011
+    },
+    {
+      "date": "2026-11-24",
+      "kind": "compra",
+      "playerId": "aitor-ruibal",
+      "ffId": 5051,
+      "playerName": "Aitor Ruibal",
+      "amount": 1500001,
+      "counterpart": "LALIGA"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "expirado",
+      "playerId": "fofana",
+      "ffId": 9670,
+      "playerName": "Fofana"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "venta",
+      "playerId": "cepeda",
+      "ffId": 17248,
+      "playerName": "Cepeda",
+      "amount": 3738418,
+      "counterpart": "LALIGA"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "compra",
+      "playerId": "moi-gomez",
+      "ffId": 841,
+      "playerName": "Moi Gómez",
+      "amount": 10770214,
+      "counterpart": "Paibol Nedved"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "venta",
+      "playerId": "unai-simon",
+      "ffId": 3693,
+      "playerName": "Unai Simón",
+      "amount": 34476593,
+      "counterpart": "LALIGA"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "compra",
+      "playerId": "fortuno",
+      "ffId": 10219,
+      "playerName": "A. Fortuño",
+      "amount": 18426493,
+      "counterpart": "Paibol Nedved"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "clausula",
+      "playerId": "marc-roca",
+      "ffId": 3215,
+      "playerName": "Marc Roca",
+      "from": 37302121,
+      "to": 54609635
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "venta",
+      "playerId": "fofana",
+      "ffId": 9670,
+      "playerName": "Fofana",
+      "amount": 52000011,
+      "counterpart": "LuckyChorris13 (cláusula)"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "venta",
+      "playerId": "galdin",
+      "ffId": 18027,
+      "playerName": "Galdin",
+      "amount": 1000000,
+      "counterpart": "El Yoryi Peperoni"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "compra",
+      "playerId": "cepeda",
+      "ffId": 17248,
+      "playerName": "Cepeda",
+      "amount": 3644732,
+      "counterpart": "LALIGA"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "compra",
+      "playerId": "gabriel-jesus",
+      "ffId": 3724,
+      "playerName": "Gabriel Jesus",
+      "amount": 16018069,
+      "counterpart": "LALIGA"
     }
   ],
   "matchdayPoints": {
@@ -13778,8 +14842,10 @@
     "9": 50,
     "10": 60,
     "11": 53,
-    "12": 92
+    "12": 91,
+    "13": 65,
+    "14": 43
   },
-  "cash": 2988800,
-  "budget": 2988800
+  "cash": 51063631,
+  "budget": 50366460
 }
