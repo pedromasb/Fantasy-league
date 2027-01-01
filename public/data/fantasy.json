@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T12:48:03.470Z",
+  "updated": "2027-01-01T19:37:30.728Z",
   "players": {
     "luis-castro": {
       "id": "luis-castro",
@@ -2299,6 +2299,15 @@
       "fullName": "Gabriel Jesus",
       "ffId": 3724,
       "statsUpdated": "2026-12-04"
+    },
+    "aimar-oroz": {
+      "id": "aimar-oroz",
+      "name": "Aimar Oroz",
+      "pos": "MID",
+      "team": "Osasuna",
+      "fullName": "Aimar Oroz",
+      "ffId": 7203,
+      "statsUpdated": "2027-01-01"
     }
   },
   "markets": {
@@ -14130,6 +14139,117 @@
           "matarazzo"
         ],
         "note": "Capitán: Fortuño (cámbialo antes de las 21:00). Revisa a Gabriel Jesus el sábado."
+      }
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "title": "Jornada 18: Aimar Oroz, por delante de Nsongo y Sadiq",
+      "summary": "Entre Sadiq, Aimar Oroz y Bil Nsongo para la jornada 18, el mejor es Aimar Oroz: la media más alta (5,63), un 90% de jugar, tres partidos seguidos de 90 minutos y visita a la Real Sociedad, el equipo más goleado de la liga (37 goles en 18 partidos). Si necesitas un delantero y no un medio, Nsongo antes que Sadiq.",
+      "analyses": [
+        {
+          "icon": "⚽",
+          "title": "Sadiq, Aimar Oroz o Bil Nsongo",
+          "question": "¿A quién alinear en la jornada 18?",
+          "table": {
+            "head": [
+              "Jugador",
+              "Pos.",
+              "Media",
+              "Últimas 5 (J13-J17)",
+              "Minutos últimos 3",
+              "Prob. J18",
+              "Rival J18",
+              "Goles encajados por el rival",
+              "Valor 7d / 30d"
+            ],
+            "rows": [
+              [
+                "Aimar Oroz (Osasuna)",
+                "MED",
+                "5,63",
+                "6, 4, 14, 2, 7",
+                "90, 90, 90",
+                "90%",
+                "Real Sociedad ✈️ (sáb 18:30)",
+                "37 en 18 (el más goleado)",
+                "+11,4% / +114%"
+              ],
+              [
+                "Bil Nsongo (Deportivo)",
+                "DEL",
+                "4,76",
+                "2, 2, 4, 11, 3",
+                "90, 90, 90",
+                "90%",
+                "Celta ✈️ (dom 21:00)",
+                "21 en 17 (de las mejores defensas)",
+                "-4,5% / -14,4%"
+              ],
+              [
+                "Sadiq (Valencia)",
+                "DEL",
+                "3,80",
+                "3, 3, 3, 7, 1",
+                "90, 90, 90",
+                "60%",
+                "Levante ✈️ (sáb 16:15)",
+                "31 en 17 (peor defensa por xG)",
+                "-4,9% / -11,4%"
+              ]
+            ],
+            "pick": 0
+          },
+          "points": [
+            "Oroz tiene la media más alta de los tres (5,63) y es fijo: 90 minutos en las tres últimas jornadas y 90% de jugar.",
+            "Su rival es el más favorable de verdad: la Real Sociedad ha encajado 37 goles en 18 partidos, más que nadie.",
+            "Además está en racha de valor (+114% en el mes): si lo tienes, también es el que más se revaloriza.",
+            "Nsongo es más regular que Sadiq (4,76 frente a 3,80 de media, 90% frente a 60%), aunque visita al Celta, que solo ha encajado 21 goles.",
+            "Sadiq tiene el partido más fácil sobre el papel (Levante), pero su probabilidad de jugar es solo del 60% y su media, la más baja.",
+            "Aviso: Understat sigue caído desde el 1 de noviembre, así que los xG de equipos son de entonces; uso también los goles encajados reales."
+          ],
+          "conclusion": "Alinea a Aimar Oroz. Si el hueco es de delantero, Bil Nsongo; Sadiq, solo si los otros dos no juegan.",
+          "playerIds": [
+            "aimar-oroz",
+            "bil-nsongo",
+            "sadiq"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "title": "Jornada 18",
+          "icon": "📋",
+          "items": [
+            {
+              "text": "Aimar Oroz: titular (5,63 de media, 90%, en San Sebastián).",
+              "playerId": "aimar-oroz"
+            },
+            {
+              "text": "Si necesitas delantero: Bil Nsongo antes que Sadiq.",
+              "playerId": "bil-nsongo"
+            },
+            {
+              "text": "Pásame tu plantilla, saldo y mercado actuales para actualizar el resto del informe: la web tiene datos de tu equipo del 4 de diciembre."
+            }
+          ]
+        }
+      ],
+      "players": {
+        "aimar-oroz": {
+          "verdict": "alinear",
+          "confidence": "alta",
+          "text": "El mejor de los tres para la J18: 5,63 de media, 90% de jugar y visita a la Real Sociedad, el equipo más goleado. Su valor sube un 114% en el mes."
+        },
+        "bil-nsongo": {
+          "verdict": "alinear",
+          "confidence": "media",
+          "text": "Segunda opción (delantero): 4,76 de media y 90% de jugar, aunque el Celta defiende bien (21 goles encajados)."
+        },
+        "sadiq": {
+          "verdict": "banquillo",
+          "confidence": "media",
+          "text": "Rival fácil (Levante), pero 60% de jugar y 3,8 de media: solo si fallan los otros dos."
+        }
       }
     }
   },
